@@ -33,4 +33,7 @@ db.Seccion = require('../models/seccionModels')(sequelizeInstance);
 db.Grado = require('../models/gradoModels')(sequelizeInstance);
 db.Clases = require('../models/claseModels')(sequelizeInstance);
 db.Maestros =require('../models/maestroModels')(sequelizeInstance);
+db.Alumnos = require('../models/alumnoModels')(sequelizeInstance);
+db.Padres = require('../models/padreModels')(sequelizeInstance);
+db.Ticket = require('../models/ticketModels')(sequelizeInstance);
 module.exports = db;

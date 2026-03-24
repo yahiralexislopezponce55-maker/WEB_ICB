@@ -19,6 +19,12 @@ const gradoRoutes = require('./routes/gradoRoutes');
 const claseRoutes = require('./routes/claseRoutes');
 
 const maestroRoutes = require('./routes/maestroRoutes');
+
+const alumnoRoutes = require('./routes/alumnoRoutes');
+
+const padreRoutes  = require('./routes/padreRoutes');
+
+const ticketRoutes = require('./routes/ticketRoutes');
 // 🔹 Crear rutas para Seccion
 app.use('/api/seccion', seccionRoutes);
 
@@ -27,4 +33,10 @@ app.use('/api/grado', gradoRoutes);
 app.use('/api/clase', claseRoutes);
 
 app.use('/api/maestro', maestroRoutes);
+
+app.use('/api/alumno', alumnoRoutes);
+
+app.use('/api/padre', padreRoutes);
+
+app.use('/api/ticket', ticketRoutes);
 module.exports = app;
